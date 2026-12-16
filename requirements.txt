@@ -1,0 +1,5 @@
+ultralytics>=8.4.226,<9
+huggingface-hub>=0.26,<2
+gradio>=5.0,<7
+Pillow>=10,<13
+
