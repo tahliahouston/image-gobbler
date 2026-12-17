@@ -40,3 +40,6 @@ The model and Ultralytics code are AGPL-3.0 licensed. Review that license before
 - Record misses and false alarms instead of treating confidence as calibrated probability.
 - Fine-tune on your own labeled examples once the prototype proves useful.
 - Add vehicle-part detection if you want reports such as “dent on front-left door.”
+
+<img width="1857" height="872" alt="image" src="https://github.com/user-attachments/assets/18928fb0-f08b-4f98-9717-b16bf320e3fe" />
+
